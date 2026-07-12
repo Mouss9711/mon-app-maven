@@ -21,5 +21,13 @@ pipeline {
                 echo 'Tous les tests passent !'
             }
         }
+
+        // Nouvelle étape ajoutée !
+        stage('Deploy') {
+            steps {
+                echo '=== ÉTAPE 4 : Déploiement simulé de l application ==='
+                echo 'Application déployée avec succès !'
+            }
+        }
     }
 }
