@@ -1,5 +1,5 @@
 pipeline {
-    agent any
+    agent { label 'linux' }
 
     stages {
         stage('Checkout') {
@@ -22,10 +22,9 @@ pipeline {
             }
         }
 
-        // Nouvelle étape ajoutée !
         stage('Deploy') {
             steps {
-                echo '=== ÉTAPE 4 : Déploiement simulé de l application ==='
+                echo '=== ÉTAPE 4 : Déploiement simulé ==='
                 echo 'Application déployée avec succès !'
             }
         }
